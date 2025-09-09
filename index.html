@@ -2,13 +2,142 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Mi Blog Personal</title>
+    <title>Mi Blog sobre Taylor Swift</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #d8b7dd; /* lila */
+            color: #333;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #f7d9e3;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: violet; /* violeta */
+            font-size: 2.5em; /* tamaño original */
+        }
+
+        header p {
+            color: #6b2e4f;
+        }
+
+        nav {
+            background-color: #ffe6ef;
+            padding: 10px 0;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #b30059;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        article {
+            background-color: #ffffff;
+            padding: 15px 20px;
+            border-left: 5px solid #b30059;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        article h2 {
+            color: #b30059;
+        }
+
+        aside {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #ffe6ef;
+            border-radius: 8px;
+        }
+
+        aside h3 {
+            color: #b30059;
+            margin-bottom: 10px;
+        }
+
+        aside ul {
+            list-style: disc inside;
+        }
+
+        aside a {
+            text-decoration: none;
+            color: #6b2e4f;
+        }
+
+        aside a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            text-align: center;
+            background-color: #f7d9e3;
+            color: #6b2e4f;
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+
+        @media (min-width: 768px) {
+            main {
+                flex-direction: row;
+                gap: 40px;
+            }
+
+            main article {
+                flex: 3;
+            }
+
+            aside {
+                flex: 1;
+            }
+
+            main, aside {
+                display: block;
+            }
+        }
+    </style>
 </head>
 <body>
 
     <header>
-        <h1>Mi Blog Personal</h1>
-        <p>Bienvenido a mi rincón en Internet.</p>
+        <h1>Mi Blog sobre Taylor Swift</h1>
+        <p>Bienvenido a mi rincón en Internet donde hablo sobre una de las artistas más grandes de nuestra generación.</p>
     </header>
 
     <nav>
@@ -21,7 +150,7 @@
 
     <main>
         <article>
-            <h2>Primer posteo</h2>
+            <h2>Por qué Taylor Swift es considerada una de las mejores artistas del mundo</h2>
             <p><strong>Fecha:</strong> 9 de septiembre de 2025</p>
             <p>Este es el contenido de la primera entrada del blog. Aquí puedes escribir tus pensamientos, experiencias o lo que desees compartir.</p>
         </article>
