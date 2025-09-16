@@ -2,177 +2,83 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Mi Blog sobre Taylor Swift</title>
+    <title>Blog de Taylor Swift</title>
     <style>
-        /* Reset básico */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
+            background-color: #E6E6FA; /* lila */
             font-family: Arial, sans-serif;
-            line-height: 1.6;
-            background-color: #d8b7dd; /* lila */
-            color: #333;
+            margin: 0;
             padding: 20px;
         }
 
-        header {
-            background-color: #f7d9e3;
-            padding: 20px;
-            border-radius: 8px;
+        h1 {
+            color: #800000; /* bordo */
             text-align: center;
-            margin-bottom: 20px;
         }
 
-        header h1 {
-            color: violet; /* violeta */
-            font-size: 2.5em; /* tamaño original */
-        }
-
-        header p {
-            color: #6b2e4f;
-        }
-
-        nav {
-            background-color: #ffe6ef;
-            padding: 10px 0;
-            margin-bottom: 20px;
-            border-radius: 8px;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #b30059;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        main {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-
-        article {
+        .post {
             background-color: #ffffff;
-            padding: 15px 20px;
-            border-left: 5px solid #b30059;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .post h2 {
+            font-size: 22px;
+            color: black;
+        }
+
+        .post p {
+            font-size: 16px;
+            color: black;
+        }
+
+        .post img {
+            width: 45%;
+            margin: 10px 2%;
             border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
         }
 
-        article h2 {
-            color: #b30059;
-        }
-
-        aside {
-            margin-top: 30px;
-            padding: 15px;
-            background-color: #ffe6ef;
-            border-radius: 8px;
-        }
-
-        aside h3 {
-            color: #b30059;
-            margin-bottom: 10px;
-        }
-
-        aside ul {
-            list-style: disc inside;
-        }
-
-        aside a {
-            text-decoration: none;
-            color: #6b2e4f;
-        }
-
-        aside a:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            margin-top: 40px;
-            padding: 15px;
+        .boton-sobre-mi {
+            display: block;
+            width: 150px;
+            margin: 30px auto;
+            padding: 10px;
+            background-color: #800000;
+            color: white;
             text-align: center;
-            background-color: #f7d9e3;
-            color: #6b2e4f;
-            border-radius: 8px;
-            font-size: 0.9em;
-        }
-
-        @media (min-width: 768px) {
-            main {
-                flex-direction: row;
-                gap: 40px;
-            }
-
-            main article {
-                flex: 3;
-            }
-
-            aside {
-                flex: 1;
-            }
-
-            main, aside {
-                display: block;
-            }
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
+    <h1>El Blog de Taylor Swift</h1>
 
-    <header>
-        <h1>Mi Blog sobre Taylor Swift</h1>
-        <p>Bienvenido a mi rincón en Internet donde hablo sobre una de las artistas más grandes de nuestra generación.</p>
-    </header>
+    <div class="post">
+        <h2>El inicio de su carrera</h2>
+        <p>Taylor comenzó su carrera musical en el género country a una edad muy temprana. Su primer álbum, lanzado en 2006, la posicionó como una joven promesa del country-pop.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Taylor_Swift_2_-_2006.jpg" alt="Taylor Swift joven">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Taylor_Swift_at_2007_ACMs.jpg" alt="Taylor en los ACMs 2007">
+    </div>
 
-    <nav>
-        <ul>
-            <li><a href="#">Inicio</a></li>
-            <li><a href="#">Sobre mí</a></li>
-            <li><a href="#">Contacto</a></li>
-        </ul>
-    </nav>
+    <div class="post">
+        <h2>Transición al pop</h2>
+        <p>Con su álbum "1989", Taylor hizo una transición exitosa al pop. Este disco fue un hito en su carrera, lleno de éxitos como "Blank Space" y "Shake It Off".</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Taylor_Swift_1989_World_Tour.jpg" alt="Taylor en 1989 Tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Taylor_Swift_at_Jingle_Ball_2014.jpg" alt="Taylor en Jingle Ball 2014">
+    </div>
 
-    <main>
-        <article>
-            <h2>Por qué Taylor Swift es considerada una de las mejores artistas del mundo</h2>
-            <p><strong>Fecha:</strong> 9 de septiembre de 2025</p>
-            <p>Este es el contenido de la primera entrada del blog. Aquí puedes escribir tus pensamientos, experiencias o lo que desees compartir.</p>
-        </article>
+    <div class="post">
+        <h2>Su renacimiento con "Folklore" y "Evermore"</h2>
+        <p>En plena pandemia, Taylor sorprendió con un giro artístico: "Folklore" y "Evermore" mostraron su lado más introspectivo y alternativo. Una era más madura y poética.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/en/5/5f/Taylor_Swift_-_Folklore.png" alt="Portada de Folklore">
+        <img src="https://upload.wikimedia.org/wikipedia/en/f/f8/Taylor_Swift_-_Evermore.png" alt="Portada de Evermore">
+    </div>
 
-        <article>
-            <h2>Título de la Entrada 2</h2>
-            <p><strong>Fecha:</strong> 8 de septiembre de 2025</p>
-            <p>Esta es otra entrada del blog. Puedes seguir agregando tantas como quieras.</p>
-        </article>
-    </main>
-
-    <aside>
-        <h3>Entradas recientes</h3>
-        <ul>
-            <li><a href="#">Título de la Entrada 1</a></li>
-            <li><a href="#">Título de la Entrada 2</a></li>
-        </ul>
-    </aside>
-
-    <footer>
-        <p>&copy; 2025 Mi Blog Personal. Todos los derechos reservados.</p>
-    </footer>
-
+    <a class="boton-sobre-mi" href="sobremi.html">Sobre mí</a>
 </body>
 </html>
+
